@@ -1,5 +1,101 @@
 [
   {
+    "a": "Grimsby Town",
+    "ag": 0,
+    "d": "12/12/2026",
+    "h": "Chesterfield",
+    "hg": 1,
+    "status": "STATUS_FULL_TIME"
+  },
+  {
+    "a": "York City",
+    "ag": 1,
+    "d": "12/12/2026",
+    "h": "Tranmere Rovers",
+    "hg": 3,
+    "status": "STATUS_FULL_TIME"
+  },
+  {
+    "a": "Northampton Town",
+    "ag": 0,
+    "d": "12/12/2026",
+    "h": "Barnet",
+    "hg": 0,
+    "status": "STATUS_SECOND_HALF"
+  },
+  {
+    "a": "Accrington Stanley",
+    "ag": 1,
+    "d": "12/12/2026",
+    "h": "Bristol Rovers",
+    "hg": 0,
+    "status": "STATUS_SECOND_HALF"
+  },
+  {
+    "a": "Crewe Alexandra",
+    "ag": 1,
+    "d": "12/12/2026",
+    "h": "Cheltenham Town",
+    "hg": 1,
+    "status": "STATUS_SECOND_HALF"
+  },
+  {
+    "a": "Newport County",
+    "ag": 1,
+    "d": "12/12/2026",
+    "h": "Crawley Town",
+    "hg": 0,
+    "status": "STATUS_SECOND_HALF"
+  },
+  {
+    "a": "Rochdale",
+    "ag": 0,
+    "d": "12/12/2026",
+    "h": "Exeter City",
+    "hg": 2,
+    "status": "STATUS_SECOND_HALF"
+  },
+  {
+    "a": "Swindon Town",
+    "ag": 0,
+    "d": "12/12/2026",
+    "h": "Fleetwood Town",
+    "hg": 1,
+    "status": "STATUS_SECOND_HALF"
+  },
+  {
+    "a": "Gillingham",
+    "ag": 0,
+    "d": "12/12/2026",
+    "h": "Oldham Athletic",
+    "hg": 1,
+    "status": "STATUS_SECOND_HALF"
+  },
+  {
+    "a": "Walsall",
+    "ag": 1,
+    "d": "12/12/2026",
+    "h": "Rotherham United",
+    "hg": 0,
+    "status": "STATUS_SECOND_HALF"
+  },
+  {
+    "a": "Colchester United",
+    "ag": 0,
+    "d": "12/12/2026",
+    "h": "Salford City",
+    "hg": 0,
+    "status": "STATUS_SECOND_HALF"
+  },
+  {
+    "a": "Port Vale",
+    "ag": 0,
+    "d": "12/12/2026",
+    "h": "Shrewsbury Town",
+    "hg": 0,
+    "status": "STATUS_SECOND_HALF"
+  },
+  {
     "a": "Salford City",
     "ag": 1,
     "d": "05/12/2026",

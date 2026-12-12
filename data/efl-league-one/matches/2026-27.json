@@ -1,5 +1,93 @@
 [
   {
+    "a": "Reading",
+    "ag": 5,
+    "d": "12/12/2026",
+    "h": "Burton Albion",
+    "hg": 2,
+    "status": "STATUS_FULL_TIME"
+  },
+  {
+    "a": "Stockport County",
+    "ag": 1,
+    "d": "12/12/2026",
+    "h": "Stevenage",
+    "hg": 1,
+    "status": "STATUS_FULL_TIME"
+  },
+  {
+    "a": "AFC Wimbledon",
+    "ag": 0,
+    "d": "12/12/2026",
+    "h": "Bradford City",
+    "hg": 2,
+    "status": "STATUS_SECOND_HALF"
+  },
+  {
+    "a": "Bromley",
+    "ag": 1,
+    "d": "12/12/2026",
+    "h": "Doncaster Rovers",
+    "hg": 1,
+    "status": "STATUS_HALFTIME"
+  },
+  {
+    "a": "Leyton Orient",
+    "ag": 0,
+    "d": "12/12/2026",
+    "h": "Huddersfield Town",
+    "hg": 1,
+    "status": "STATUS_SECOND_HALF"
+  },
+  {
+    "a": "Wigan Athletic",
+    "ag": 2,
+    "d": "12/12/2026",
+    "h": "Luton Town",
+    "hg": 1,
+    "status": "STATUS_SECOND_HALF"
+  },
+  {
+    "a": "Wycombe Wanderers",
+    "ag": 1,
+    "d": "12/12/2026",
+    "h": "Mansfield Town",
+    "hg": 0,
+    "status": "STATUS_SECOND_HALF"
+  },
+  {
+    "a": "Cambridge United",
+    "ag": 1,
+    "d": "12/12/2026",
+    "h": "Milton Keynes Dons",
+    "hg": 1,
+    "status": "STATUS_SECOND_HALF"
+  },
+  {
+    "a": "Plymouth Argyle",
+    "ag": 0,
+    "d": "12/12/2026",
+    "h": "Notts County",
+    "hg": 0,
+    "status": "STATUS_SECOND_HALF"
+  },
+  {
+    "a": "Blackpool",
+    "ag": 0,
+    "d": "12/12/2026",
+    "h": "Oxford United",
+    "hg": 1,
+    "status": "STATUS_SECOND_HALF"
+  },
+  {
+    "a": "Barnsley",
+    "ag": 0,
+    "d": "12/12/2026",
+    "h": "Peterborough United",
+    "hg": 0,
+    "status": "STATUS_SECOND_HALF"
+  },
+  {
     "a": "Oxford United",
     "ag": 1,
     "d": "05/12/2026",
