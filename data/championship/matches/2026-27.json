@@ -1,11 +1,11 @@
 [
   {
     "a": "Norwich City",
-    "ag": 1,
+    "ag": 2,
     "d": "13/12/2026",
     "h": "Lincoln City",
     "hg": 2,
-    "status": "STATUS_SECOND_HALF"
+    "status": "STATUS_FULL_TIME"
   },
   {
     "a": "Middlesbrough",
